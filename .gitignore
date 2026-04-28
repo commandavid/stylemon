@@ -29,16 +29,9 @@ bin/
 ### Mac OS ###
 .DS_Store
 
-
 # Model files (downloaded from remote storage)
 *.onnx
 *.prototxt
-
-# Output images
-output.png
-output.jpg
-*.png
-*.jpg
 
 # Python cache
 __pycache__/
