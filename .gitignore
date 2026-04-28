@@ -28,3 +28,44 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+
+# Model files (downloaded from remote storage)
+*.onnx
+*.prototxt
+
+# Output images
+output.png
+output.jpg
+*.png
+*.jpg
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+
+# Large external dependencies
+ailia-models/
+
+# Virtual environments
+venv/
+env/
+ENV/
